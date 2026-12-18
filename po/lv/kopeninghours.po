@@ -2,13 +2,14 @@
 # This file is distributed under the same license as the kopeninghours package.
 #
 # SPDX-FileCopyrightText: 2024 Toms Trasuns <toms.trasuns@posteo.net>
+# SPDX-FileCopyrightText: 2026 Rihards Priedītis <rprieditis@gmail.com>
 msgid ""
 msgstr ""
 "Project-Id-Version: kopeninghours\n"
 "Report-Msgid-Bugs-To: https://bugs.kde.org\n"
 "POT-Creation-Date: 2025-11-17 11:51+0000\n"
-"PO-Revision-Date: 2024-03-09 19:38+0200\n"
-"Last-Translator: Toms Trasuns <toms.trasuns@posteo.net>\n"
+"PO-Revision-Date: 2026-12-16 10:17+0200\n"
+"Last-Translator: Rihards Priedītis <rprieditis@gmail.com>\n"
 "Language-Team: Latvian <kde-i18n-doc@kde.org>\n"
 "Language: lv\n"
 "MIME-Version: 1.0\n"
@@ -100,7 +101,7 @@ msgid "Currently closed (%2), opens in one hour"
 msgid_plural "Currently closed (%2), opens in %1 hours"
 msgstr[0] "Slēgts (%2), atvērsies pēc %1 stundas"
 msgstr[1] "Slēgts (%2), atvērsies pēc %1 stundām"
-msgstr[2] "Slēgts (%2), atvērsies pēc %1 stundu"
+msgstr[2] "Slēgts (%2), atvērsies pēc %1 stundām"
 
 #: lib/display.cpp:86
 #, kde-format
